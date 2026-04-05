@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 import Image1 from "../assets/ImgCarrousel1.jpg";
 import Image2 from "../assets/ImgCarrousel2.jpg";
 import Image3 from "../assets/ImgCarrousel3.jpg";
@@ -66,12 +67,12 @@ const Carousel = () => {
               <p className="text-lg mb-6 max-w-lg text-secondarytext">
                 {slide.text}
               </p>
-              <a
-                href={slide.buttonLink}
+              <Link
+                to={slide.buttonLink}
                 className="bg-primary hover:bg-accent text-white font-medium px-6 py-3 rounded-lg transition-colors"
               >
                 {slide.buttonText}
-              </a>
+              </Link>
             </div>
           </div>
         ))}
